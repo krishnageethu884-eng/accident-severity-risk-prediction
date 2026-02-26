@@ -1,0 +1,13 @@
+# Ignore datasets
+*.csv
+
+# Ignore trained models
+*.pkl
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore environments
+venv/
+.env
